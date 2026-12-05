@@ -1,0 +1,252 @@
+{
+ "title": "Algo",
+ "levels": [
+  {
+   "name": "Niveau 1 · Bases",
+   "questions": [
+    {
+     "q": "Combien d'itérations : pour i de 1 à 5 ?",
+     "c": [
+      "4",
+      "5",
+      "6",
+      "Infini"
+     ],
+     "a": 1,
+     "w": "1,2,3,4,5 : 5 passages."
+    },
+    {
+     "q": "Quelle structure choisir quand on ne connaît pas le nombre de tours ?",
+     "c": [
+      "pour",
+      "tant que",
+      "si",
+      "sinon"
+     ],
+     "a": 1,
+     "w": "« tant que » boucle jusqu'à ce que la condition devienne fausse."
+    },
+    {
+     "q": "Différence entre tant que et répéter…jusqu'à ?",
+     "c": [
+      "Aucune",
+      "répéter s'exécute au moins une fois",
+      "tant que s'exécute au moins une fois",
+      "répéter ne boucle jamais"
+     ],
+     "a": 1,
+     "w": "répéter teste la condition à la fin."
+    },
+    {
+     "q": "Résultat de 17 mod 5 ?",
+     "c": [
+      "3",
+      "2",
+      "3,4",
+      "12"
+     ],
+     "a": 1,
+     "w": "17 = 3×5 + 2 : le reste est 2."
+    },
+    {
+     "q": "Un tableau de 10 cases : quel indice de la dernière (départ à 0) ?",
+     "c": [
+      "10",
+      "9",
+      "11",
+      "1"
+     ],
+     "a": 1,
+     "w": "Les indices vont de 0 à 9."
+    },
+    {
+     "q": "Que fait : x ← 3 ; x ← x + 2 ; ?",
+     "c": [
+      "x vaut 3",
+      "x vaut 5",
+      "x vaut 2",
+      "Erreur"
+     ],
+     "a": 1,
+     "w": "On additionne 2 à la valeur actuelle de x."
+    },
+    {
+     "q": "Un booléen peut valoir…",
+     "c": [
+      "Un nombre",
+      "Vrai ou Faux",
+      "Du texte",
+      "Rien"
+     ],
+     "a": 1,
+     "w": "Deux valeurs possibles seulement."
+    },
+    {
+     "q": "Que renvoie (5 > 3) ET (2 > 4) ?",
+     "c": [
+      "Vrai",
+      "Faux",
+      "5",
+      "Erreur"
+     ],
+     "a": 1,
+     "w": "Un ET exige que les deux conditions soient vraies : la seconde est fausse."
+    }
+   ]
+  },
+  {
+   "name": "Niveau 2 · Tris, complexité, récursivité",
+   "questions": [
+    {
+     "q": "Complexité d'un tri à bulles ?",
+     "c": [
+      "O(n)",
+      "O(n log n)",
+      "O(n²)",
+      "O(1)"
+     ],
+     "a": 2,
+     "w": "Deux boucles imbriquées sur n éléments."
+    },
+    {
+     "q": "Complexité de la recherche dichotomique ?",
+     "c": [
+      "O(n)",
+      "O(log n)",
+      "O(n²)",
+      "O(1)"
+     ],
+     "a": 1,
+     "w": "On divise l'espace de recherche par 2 à chaque étape (tableau trié)."
+    },
+    {
+     "q": "Prérequis de la recherche dichotomique ?",
+     "c": [
+      "Tableau trié",
+      "Tableau d'entiers positifs",
+      "Tableau de taille paire",
+      "Aucun"
+     ],
+     "a": 0,
+     "w": "Sans tri, on ne sait pas de quel côté chercher."
+    },
+    {
+     "q": "Une fonction récursive doit toujours avoir…",
+     "c": [
+      "Une boucle",
+      "Un cas d'arrêt",
+      "Un tableau",
+      "Deux paramètres"
+     ],
+     "a": 1,
+     "w": "Sans cas de base, elle s'appelle indéfiniment (débordement de pile)."
+    },
+    {
+     "q": "factorielle(n) = n × factorielle(n-1) ; quel est le cas d'arrêt ?",
+     "c": [
+      "n = 10",
+      "n = 0 (renvoie 1)",
+      "n < 0",
+      "Aucun"
+     ],
+     "a": 1,
+     "w": "factorielle(0) = 1 termine la récursion."
+    },
+    {
+     "q": "Que fait le tri par sélection ?",
+     "c": [
+      "Échange voisins jusqu'à tri",
+      "Cherche le minimum et le place en tête, puis recommence",
+      "Divise le tableau en deux",
+      "Mélange le tableau"
+     ],
+     "a": 1,
+     "w": "À chaque tour, il sélectionne le plus petit élément restant."
+    },
+    {
+     "q": "Parcourir un tableau de n éléments une fois : complexité ?",
+     "c": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n²)"
+     ],
+     "a": 2,
+     "w": "Un passage par élément : linéaire."
+    },
+    {
+     "q": "Passage par valeur vs par référence ?",
+     "c": [
+      "Valeur : la fonction travaille sur une copie ; référence : sur l'original",
+      "Identiques",
+      "Valeur : modifie l'original",
+      "Référence : copie la variable"
+     ],
+     "a": 0,
+     "w": "Avec une référence, les modifications dans la fonction se voient à l'extérieur."
+    },
+    {
+     "q": "Quelle est la sortie de : s←0 ; pour i de 1 à 4 : s←s+i ; ?",
+     "c": [
+      "4",
+      "10",
+      "24",
+      "6"
+     ],
+     "a": 1,
+     "w": "1+2+3+4 = 10."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  [
+   "Variable",
+   "Case mémoire nommée qui contient une valeur et a un type."
+  ],
+  [
+   "Boucle pour",
+   "Nombre de tours connu à l'avance."
+  ],
+  [
+   "Boucle tant que",
+   "Teste la condition avant chaque tour, peut ne jamais s'exécuter."
+  ],
+  [
+   "Boucle répéter…jusqu'à",
+   "Teste à la fin : s'exécute au moins une fois."
+  ],
+  [
+   "Tri à bulles",
+   "Compare les voisins et les échange ; O(n²)."
+  ],
+  [
+   "Tri par sélection",
+   "Trouve le minimum, le met en place, recommence ; O(n²)."
+  ],
+  [
+   "Recherche dichotomique",
+   "Divise par 2 un tableau trié ; O(log n)."
+  ],
+  [
+   "Récursivité",
+   "Une fonction qui s'appelle elle-même avec un cas d'arrêt obligatoire."
+  ],
+  [
+   "Complexité",
+   "Mesure de l'évolution du temps (ou mémoire) selon la taille n des données."
+  ],
+  [
+   "Pseudo-code",
+   "Description d'un algorithme indépendante du langage."
+  ],
+  [
+   "Modulo (mod)",
+   "Reste de la division entière : 17 mod 5 = 2."
+  ],
+  [
+   "Paramètre par référence",
+   "La fonction reçoit l'original, ses modifications sont visibles de l'appelant."
+  ]
+ ]
+}
