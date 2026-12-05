@@ -37,7 +37,7 @@ export async function signup(p,pw){p=clean(p);
 export async function login(p,pw){p=clean(p);me=(await signInWithEmailAndPassword(auth,mail(p),pw)).user;await load();}
 export async function loginGoogle(){me=(await signInWithPopup(auth,new GoogleAuthProvider())).user;await load();}
 export async function choosePseudo(p){await createProfile(clean(p));admin=false;}
-export const logout=async()=>{await signOut(auth);me=prof=null;admin=false;pending=false};
+export const logout=async()=>{await signOut(auth);me=prof=null;admin=false;pending=false}; 
 export const progress=()=>prof??fresh('');
 export function record(subj,mode,score,total){
   const id=subj+':'+mode,pct=Math.round(score/total*100);
