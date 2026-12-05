@@ -18,3 +18,4 @@ export async function adminView(){
       h('div',{class:'card',style:'overflow:auto'},h('table',{},h('thead',{},h('tr',{},h('th',{},'Pseudo'),h('th',{},'XP'),h('th',{},'Actions'))),tb)),
       h('p',{class:'mut'},'Supprimer un profil ne supprime pas le compte de connexion : fais-le dans Firebase Authentication si besoin.')));
   }catch(e){mount(h('p',{},S.errMsg(e)))}}
+ 
