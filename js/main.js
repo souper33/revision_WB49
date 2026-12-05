@@ -12,7 +12,7 @@ function loginView(){const p=h('input',{placeholder:'Pseudo',maxlength:20}),w=h(
   const go=fn=>async()=>{e.textContent='…';try{await fn(p.value.trim(),w.value);route()}catch(x){e.textContent=S.errMsg(x)}};
   w.onkeydown=k=>k.key==='Enter'&&go(S.login)();
   mount(h('div',{class:'card'},h('h2',{},'Bienvenue 👋'),h('p',{},'Ton compte et ta progression sont enregistrés en ligne : retrouve-les sur n’importe quel appareil.'),
-    p,' ',w,h('p',{}),h('button',{onclick:go(S.login)},'Se connecter'),' ',h('button',{class:'alt',style:'width:auto',onclick:go(S.signup)},'Créer un compte'),e));}
+    p,' ',w,h('p',{}),h('button',{onclick:go(S.login)},'Se connecter'),' ',h('button',{class:'alt',style:'width:auto',onclick:go(S.signup)},'Créer un compte'),' ',h('button',{class:'alt',style:'width:auto',onclick:go(S.loginGoogle)},'Continuer avec Google'),e));}
 function home(){const p=S.progress();
   mount(h('div',{},h('h2',{},'Choisis une matière'),h('div',{class:'grid'},SUBJECTS.map(s=>
     card('#/s/'+s,h('h3',{},s==='coo'?'🧩 COO — Conception orientée objet':'🧮 Algo'),
@@ -25,7 +25,12 @@ async function subject(s){const d=await data(s),p=S.progress();
     h('div',{class:'grid'},
       card(`#/s/${s}/cards`,h('h3',{},'🃏 Flashcards'),h('span',{class:'mut'},d.cards.length+' cartes')),
       card(`#/s/${s}/chrono`,h('h3',{},'⚡ Chrono 15 s'),h('span',{class:'mut'},'Toutes les questions, mélangées'))))); }
-async function route(){head();if(!S.user())return loginView();
+function pseudoView(){const p=h('input',{placeholder:'Ton pseudo',maxlength:20}),e=h('p',{class:'mut'});
+  const go=async()=>{e.textContent='…';try{await S.choosePseudo(p.value.trim());route()}catch(x){e.textContent=S.errMsg(x)}};
+  p.onkeydown=k=>k.key==='Enter'&&go();
+  mount(h('div',{class:'card'},h('h2',{},'Dernière étape 🎉'),h('p',{},'Choisis le pseudo affiché dans le classement (3 à 20 caractères : lettres, chiffres, _ ou -). Il ne pourra plus être changé.'),
+    p,' ',h('button',{onclick:go},'Valider'),' ',h('button',{class:'alt',style:'width:auto',onclick:async()=>{await S.logout();route()}},'Annuler'),e));}
+async function route(){head();if(S.needsPseudo())return pseudoView();if(!S.user())return loginView();
   const[,k,s,m,n]=location.hash.split('/');
   if(k==='rank')return leaderboard();
   if(k==='admin')return adminView();
