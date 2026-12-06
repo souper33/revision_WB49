@@ -1,0 +1,177 @@
+[
+ {
+  "id": "classe",
+  "e": "🏗️",
+  "n": "Classe",
+  "r": "commune",
+  "t": "Le plan : décrit les attributs et les méthodes."
+ },
+ {
+  "id": "objet",
+  "e": "🏠",
+  "n": "Objet",
+  "r": "commune",
+  "t": "La maison construite à partir du plan."
+ },
+ {
+  "id": "attribut",
+  "e": "🏷️",
+  "n": "Attribut",
+  "r": "commune",
+  "t": "Une donnée portée par l'objet (couleur, âge…)."
+ },
+ {
+  "id": "methode",
+  "e": "⚙️",
+  "n": "Méthode",
+  "r": "commune",
+  "t": "Un traitement que l'objet sait faire."
+ },
+ {
+  "id": "constructeur",
+  "e": "🔨",
+  "n": "Constructeur",
+  "r": "commune",
+  "t": "Initialise l'objet à sa création ; jamais typé, même pas void."
+ },
+ {
+  "id": "reference",
+  "e": "📺",
+  "n": "Référence",
+  "r": "commune",
+  "t": "La télécommande : contient l'adresse de l'objet, ou null."
+ },
+ {
+  "id": "instance",
+  "e": "🧪",
+  "n": "Instance",
+  "r": "commune",
+  "t": "Un objet créé avec new à partir d'une classe."
+ },
+ {
+  "id": "getter",
+  "e": "👀",
+  "n": "Getter",
+  "r": "commune",
+  "t": "Lit un attribut privé."
+ },
+ {
+  "id": "setter",
+  "e": "✏️",
+  "n": "Setter",
+  "r": "commune",
+  "t": "Modifie un attribut privé en vérifiant la valeur."
+ },
+ {
+  "id": "package",
+  "e": "📦",
+  "n": "Package",
+  "r": "commune",
+  "t": "Un dossier qui range des classes cohérentes."
+ },
+ {
+  "id": "this",
+  "e": "🪞",
+  "n": "this",
+  "r": "commune",
+  "t": "Désigne l'objet courant."
+ },
+ {
+  "id": "null",
+  "e": "🔌",
+  "n": "null",
+  "r": "commune",
+  "t": "Référence débranchée : elle ne pointe vers aucun objet."
+ },
+ {
+  "id": "encapsulation",
+  "e": "🥤",
+  "n": "Encapsulation",
+  "r": "rare",
+  "t": "Le distributeur : attributs privés, accès par méthodes publiques."
+ },
+ {
+  "id": "heritage",
+  "e": "🧬",
+  "n": "Héritage",
+  "r": "rare",
+  "t": "Relation « est un » : l'enfant réutilise le parent."
+ },
+ {
+  "id": "polymorphisme",
+  "e": "🎭",
+  "n": "Polymorphisme",
+  "r": "rare",
+  "t": "Même appel, comportement selon le type réel de l'objet."
+ },
+ {
+  "id": "abstraite",
+  "e": "🌫️",
+  "n": "Classe abstraite",
+  "r": "rare",
+  "t": "Non instanciable ; impose des méthodes à ses enfants."
+ },
+ {
+  "id": "interface",
+  "e": "📜",
+  "n": "Interface",
+  "r": "rare",
+  "t": "Un contrat de méthodes à implémenter."
+ },
+ {
+  "id": "association",
+  "e": "🔗",
+  "n": "Association",
+  "r": "rare",
+  "t": "« A un » : attribut du type de l'autre classe."
+ },
+ {
+  "id": "composition",
+  "e": "🧱",
+  "n": "Composition",
+  "r": "rare",
+  "t": "« Se compose de » : la partie disparaît avec le tout."
+ },
+ {
+  "id": "dependance",
+  "e": "🤝",
+  "n": "Dépendance",
+  "r": "rare",
+  "t": "Utilise un objet le temps d'une méthode (paramètre)."
+ },
+ {
+  "id": "static",
+  "e": "📋",
+  "n": "static",
+  "r": "rare",
+  "t": "Partagé par toutes les instances, un seul exemplaire."
+ },
+ {
+  "id": "demeter",
+  "e": "🕊️",
+  "n": "Loi de Déméter",
+  "r": "legendaire",
+  "t": "Ne parle qu'à tes amis directs : évite a.getB().getC()."
+ },
+ {
+  "id": "solid",
+  "e": "💎",
+  "n": "SOLID",
+  "r": "legendaire",
+  "t": "Les 5 principes : SRP, OCP, LSP, ISP, DIP."
+ },
+ {
+  "id": "liskov",
+  "e": "👑",
+  "n": "Principe de Liskov",
+  "r": "legendaire",
+  "t": "Un enfant doit pouvoir remplacer son parent sans rien casser."
+ },
+ {
+  "id": "dip",
+  "e": "🗝️",
+  "n": "Inversion des dépendances",
+  "r": "legendaire",
+  "t": "Dépendre d'abstractions, pas de classes précises."
+ }
+]
